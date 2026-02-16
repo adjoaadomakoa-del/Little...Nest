@@ -1,2 +1,2 @@
-# Little...Nest
-pregnancy app
+# Little-Nest
+Pregnancy tracker
